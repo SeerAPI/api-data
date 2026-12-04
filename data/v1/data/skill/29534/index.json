@@ -1,0 +1,86 @@
+{
+  "id": 29534,
+  "name": "混影伏行",
+  "power": 0,
+  "max_pp": 5,
+  "accuracy": 100,
+  "crit_rate": null,
+  "priority": 0,
+  "must_hit": true,
+  "atk_num": 1,
+  "info": "开始免疫并反弹异常状态了；令对手害怕了；开始恢复自身技能的PP值了；自身的能力提升状态得到了保护；对手的能力下降开始无法解除与反转了",
+  "category": {
+    "id": 4,
+    "url": "https://api.seerapi.com/v1/skill_category/4"
+  },
+  "type": {
+    "id": 8,
+    "url": "https://api.seerapi.com/v1/element_type_combination/8"
+  },
+  "learned_by_pet": [],
+  "skill_effect": [
+    {
+      "info": "4回合内免疫并反弹所有受到的异常状态",
+      "analyze_info": "[sprite name=iconHit]4回合内免疫并[color=#52a5f2]反弹[/color]所有受到的异常状态（boss有效）",
+      "args": [
+        4
+      ],
+      "effect": {
+        "id": 191,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/191"
+      }
+    },
+    {
+      "info": "100%令对手害怕，未触发则免疫下1次受到的攻击伤害并反弹等量的固定伤害",
+      "analyze_info": "[sprite name=iconHit]100%令对手[color=#57c975]害怕[/color]，[color=#52a5f2]未触发[/color]则免疫下1次受到的[color=#52a5f2]攻击伤害[/color]并[color=#52a5f2]反弹[/color]等量的[color=#52a5f2]固定伤害[/color]",
+      "args": [
+        100,
+        6,
+        1
+      ],
+      "effect": {
+        "id": 1278,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1278"
+      }
+    },
+    {
+      "info": "3回合内每回合结束后恢复自身所有技能1点PP值",
+      "analyze_info": "[sprite name=iconHit]3回合内每[color=#57c975]回合结束后[/color]恢复自身所有技能1点PP值",
+      "args": [
+        3,
+        0,
+        1
+      ],
+      "effect": {
+        "id": 1655,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1655"
+      }
+    },
+    {
+      "info": "3回合内自身的能力提升状态无法被消除或吸取",
+      "analyze_info": "[sprite name=iconHit]3回合内自身的能力提升状态无法被消除或[color=#52a5f2]吸取[/color]",
+      "args": [
+        3
+      ],
+      "effect": {
+        "id": 1683,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1683"
+      }
+    },
+    {
+      "info": "3回合内对手的能力下降状态无法被解除或反转",
+      "analyze_info": "[sprite name=iconHit]3回合内对手的能力下降状态无法被解除或反转",
+      "args": [
+        3
+      ],
+      "effect": {
+        "id": 1684,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1684"
+      }
+    }
+  ],
+  "friend_skill_effect": [],
+  "hide_effect": null,
+  "advance": null,
+  "hash": "bed8b6bd"
+}

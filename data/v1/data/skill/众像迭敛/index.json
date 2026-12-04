@@ -1,0 +1,69 @@
+{
+  "data": {
+    "38671": {
+      "id": 38671,
+      "name": "众像迭敛",
+      "power": 85,
+      "max_pp": 5,
+      "accuracy": 100,
+      "crit_rate": 6.25,
+      "priority": 3,
+      "must_hit": false,
+      "atk_num": 1,
+      "info": null,
+      "category": {
+        "id": 2,
+        "url": "https://api.seerapi.com/v1/skill_category/2"
+      },
+      "type": {
+        "id": 38,
+        "url": "https://api.seerapi.com/v1/element_type_combination/38"
+      },
+      "learned_by_pet": [],
+      "skill_effect": [
+        {
+          "info": "消除对手能力提升状态，消除成功则恢复自身全部体力，若对手不处于能力提升状态则2回合内对手无法通过自身技能恢复体力",
+          "analyze_info": "[sprite name=iconHit]消除对手能力提升状态，消除成功则恢复自身全部体力，若对手不处于能力提升状态则2回合内对手[color=#52a5f2]无法通过自身技能恢复体力[/color]",
+          "args": [
+            2
+          ],
+          "effect": {
+            "id": 1361,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/1361"
+          }
+        },
+        {
+          "info": "下1次对手使用的先制等级为0或1的技能无效",
+          "analyze_info": "[sprite name=iconHit]下1次对手使用的[color=#52a5f2]先制[/color]等级为0或1的技能无效",
+          "args": [
+            1,
+            0,
+            1
+          ],
+          "effect": {
+            "id": 2050,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2050"
+          }
+        },
+        {
+          "info": "未击败对手时，若对手当回合未使用技能则吸取对手所有技能1点PP，每溢出2点对手1回合内先制-1",
+          "analyze_info": "[sprite name=iconHit]未[color=#57c975]击败[/color]对手时，若对手[color=#52a5f2]当回合[/color]未使用技能则[color=#52a5f2]吸取[/color]对手所有技能1点PP，每溢出2点对手1回合内[color=#52a5f2]先制[/color]-1",
+          "args": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "effect": {
+            "id": 2632,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2632"
+          }
+        }
+      ],
+      "friend_skill_effect": [],
+      "hide_effect": null,
+      "advance": null
+    }
+  },
+  "hash": "a10e54b3"
+}

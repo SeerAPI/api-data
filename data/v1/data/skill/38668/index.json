@@ -1,0 +1,64 @@
+{
+  "id": 38668,
+  "name": "澜音叩汐",
+  "power": 85,
+  "max_pp": 20,
+  "accuracy": 97,
+  "crit_rate": 6.25,
+  "priority": 3,
+  "must_hit": false,
+  "atk_num": 1,
+  "info": null,
+  "category": {
+    "id": 2,
+    "url": "https://api.seerapi.com/v1/skill_category/2"
+  },
+  "type": {
+    "id": 20,
+    "url": "https://api.seerapi.com/v1/element_type_combination/20"
+  },
+  "learned_by_pet": [],
+  "skill_effect": [
+    {
+      "info": "反转对手能力提升，反转成功下2回合先制+3",
+      "analyze_info": "[sprite name=iconHit][color=#52a5f2]反转[/color]对手能力提升，反转成功下2回合[color=#52a5f2]先制[/color]+3（boss有效）",
+      "args": [
+        2,
+        3
+      ],
+      "effect": {
+        "id": 743,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/743"
+      }
+    },
+    {
+      "info": "消除对手能力提升状态，若消除状态成功，则自身特攻等级+2",
+      "analyze_info": "[sprite name=iconHit]消除对手能力提升状态，若消除状态成功，则自身特攻等级+2（boss有效）",
+      "args": [
+        2,
+        2
+      ],
+      "effect": {
+        "id": 430,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/430"
+      }
+    },
+    {
+      "info": "造成的攻击伤害若高于200则令自身下2回合所有技能先制+1",
+      "analyze_info": "[sprite name=iconHit]造成的[color=#52a5f2]攻击伤害[/color]若高于200则令自身下2回合所有[color=#52a5f2]技能先制[/color]+1",
+      "args": [
+        200,
+        2,
+        1
+      ],
+      "effect": {
+        "id": 1223,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1223"
+      }
+    }
+  ],
+  "friend_skill_effect": [],
+  "hide_effect": null,
+  "advance": null,
+  "hash": "fd4fd03e"
+}

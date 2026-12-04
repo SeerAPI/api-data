@@ -1,0 +1,53 @@
+{
+  "data": {
+    "265": {
+      "type": {
+        "id": 1,
+        "url": "https://api.seerapi.com/v1/autocard_cardtype/1"
+      },
+      "element_type": {
+        "id": 10,
+        "url": "https://api.seerapi.com/v1/autocard_element_type/10"
+      },
+      "id": 265,
+      "name": "卡德玛斯特",
+      "description": "从手牌放置到场上时，获得1张灵能呼唤；使用灵能呼唤后，获得等同于招募精灵等级的属性值",
+      "level": 4,
+      "cost": 3,
+      "is_token": false,
+      "attack": 1,
+      "health": 3,
+      "is_awakened": false,
+      "awaken_card": {
+        "id": 10265,
+        "url": "https://api.seerapi.com/v1/autocard/10265"
+      },
+      "non_awaken_card": null
+    },
+    "10265": {
+      "type": {
+        "id": 1,
+        "url": "https://api.seerapi.com/v1/autocard_cardtype/1"
+      },
+      "element_type": {
+        "id": 10,
+        "url": "https://api.seerapi.com/v1/autocard_element_type/10"
+      },
+      "id": 10265,
+      "name": "卡德玛斯特",
+      "description": "从手牌放置到场上时，获得1张灵能呼唤；使用灵能呼唤后，获得等同于招募精灵等级两倍的属性值",
+      "level": 4,
+      "cost": 3,
+      "is_token": false,
+      "attack": 2,
+      "health": 6,
+      "is_awakened": true,
+      "awaken_card": null,
+      "non_awaken_card": {
+        "id": 265,
+        "url": "https://api.seerapi.com/v1/autocard/265"
+      }
+    }
+  },
+  "hash": "4b5a002a"
+}

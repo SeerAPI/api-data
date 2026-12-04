@@ -1,0 +1,53 @@
+{
+  "data": {
+    "260": {
+      "type": {
+        "id": 1,
+        "url": "https://api.seerapi.com/v1/autocard_cardtype/1"
+      },
+      "element_type": {
+        "id": 10,
+        "url": "https://api.seerapi.com/v1/autocard_element_type/10"
+      },
+      "id": 260,
+      "name": "奈尼芬多",
+      "description": "法术牌指定自身为目标时，自身永久获得+2/+2，并使所有相邻己方精灵永久获得+1/+1（本阶段剩余：{0}）",
+      "level": 3,
+      "cost": 3,
+      "is_token": false,
+      "attack": 2,
+      "health": 3,
+      "is_awakened": false,
+      "awaken_card": {
+        "id": 10260,
+        "url": "https://api.seerapi.com/v1/autocard/10260"
+      },
+      "non_awaken_card": null
+    },
+    "10260": {
+      "type": {
+        "id": 1,
+        "url": "https://api.seerapi.com/v1/autocard_cardtype/1"
+      },
+      "element_type": {
+        "id": 10,
+        "url": "https://api.seerapi.com/v1/autocard_element_type/10"
+      },
+      "id": 10260,
+      "name": "奈尼芬多",
+      "description": "法术牌指定自身为目标时，自身永久获得+4/+4，并使所有相邻己方精灵永久获得+2/+2（本阶段剩余：{0}）",
+      "level": 3,
+      "cost": 3,
+      "is_token": false,
+      "attack": 4,
+      "health": 6,
+      "is_awakened": true,
+      "awaken_card": null,
+      "non_awaken_card": {
+        "id": 260,
+        "url": "https://api.seerapi.com/v1/autocard/260"
+      }
+    }
+  },
+  "hash": "c1f86b69"
+}

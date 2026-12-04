@@ -1,0 +1,53 @@
+{
+  "data": {
+    "262": {
+      "type": {
+        "id": 1,
+        "url": "https://api.seerapi.com/v1/autocard_cardtype/1"
+      },
+      "element_type": {
+        "id": 10,
+        "url": "https://api.seerapi.com/v1/autocard_element_type/10"
+      },
+      "id": 262,
+      "name": "艾隆尼斯",
+      "description": "从手牌放置到场上时，获得1张真实具现；使用真实具现后，自身永久获得+4/+4",
+      "level": 4,
+      "cost": 3,
+      "is_token": false,
+      "attack": 2,
+      "health": 3,
+      "is_awakened": false,
+      "awaken_card": {
+        "id": 10262,
+        "url": "https://api.seerapi.com/v1/autocard/10262"
+      },
+      "non_awaken_card": null
+    },
+    "10262": {
+      "type": {
+        "id": 1,
+        "url": "https://api.seerapi.com/v1/autocard_cardtype/1"
+      },
+      "element_type": {
+        "id": 10,
+        "url": "https://api.seerapi.com/v1/autocard_element_type/10"
+      },
+      "id": 10262,
+      "name": "艾隆尼斯",
+      "description": "从手牌放置到场上时，获得1张双重具现；使用真实具现或双重具现后，自身永久获得+8/+8",
+      "level": 4,
+      "cost": 3,
+      "is_token": false,
+      "attack": 4,
+      "health": 6,
+      "is_awakened": true,
+      "awaken_card": null,
+      "non_awaken_card": {
+        "id": 262,
+        "url": "https://api.seerapi.com/v1/autocard/262"
+      }
+    }
+  },
+  "hash": "37cd20dd"
+}

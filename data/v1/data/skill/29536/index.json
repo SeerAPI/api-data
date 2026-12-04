@@ -1,0 +1,82 @@
+{
+  "id": 29536,
+  "name": "四辰不陨",
+  "power": 0,
+  "max_pp": 5,
+  "accuracy": 95,
+  "crit_rate": null,
+  "priority": 0,
+  "must_hit": true,
+  "atk_num": 1,
+  "info": "开始免疫并反弹异常状态了；转移自身的能力下降状态给对手；要害受到了保护；对手的属性技能开始失效了",
+  "category": {
+    "id": 4,
+    "url": "https://api.seerapi.com/v1/skill_category/4"
+  },
+  "type": {
+    "id": 8,
+    "url": "https://api.seerapi.com/v1/element_type_combination/8"
+  },
+  "learned_by_pet": [],
+  "skill_effect": [
+    {
+      "info": "此技能位于1/2/3/4号位时，自身获得冠绝火龙/冠绝飞龙/冠绝岩龙/冠绝冰龙神力",
+      "analyze_info": "[sprite name=iconInherent]此技能位于1/2/3/4号位时，自身获得[color=#f35555]冠绝火龙神力[/color]/[color=#f35555]冠绝飞龙神力[/color]/[color=#f35555]冠绝岩龙神力[/color]/[color=#f35555]冠绝冰龙神力[/color]",
+      "args": [],
+      "effect": {
+        "id": 2633,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2633"
+      }
+    },
+    {
+      "info": "4回合内免疫并反弹所有受到的异常状态",
+      "analyze_info": "[sprite name=iconHit]4回合内免疫并[color=#52a5f2]反弹[/color]所有受到的异常状态（boss有效）",
+      "args": [
+        4
+      ],
+      "effect": {
+        "id": 191,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/191"
+      }
+    },
+    {
+      "info": "4回合内每回合自身的能力下降状态都会反馈到对手身上",
+      "analyze_info": "[sprite name=iconHit]4回合内每回合自身的能力下降状态都会反馈到对手身上",
+      "args": [
+        4
+      ],
+      "effect": {
+        "id": 740,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/740"
+      }
+    },
+    {
+      "info": "对手为自身天敌或自身为对手天敌时，自身下1次受到高于400的攻击伤害后保留1点体力",
+      "analyze_info": "[sprite name=iconHit]对手为自身天敌或自身为对手天敌时，自身下1次受到高于400的[color=#52a5f2]攻击伤害[/color]后[color=#52a5f2]保留[/color]1点体力",
+      "args": [
+        1,
+        400,
+        1
+      ],
+      "effect": {
+        "id": 2634,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2634"
+      }
+    },
+    {
+      "info": "3回合内令对手使用的属性技能无效",
+      "analyze_info": "[sprite name=iconHit]3回合内令对手使用的属性技能无效（boss有效）",
+      "args": [
+        3
+      ],
+      "effect": {
+        "id": 478,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/478"
+      }
+    }
+  ],
+  "friend_skill_effect": [],
+  "hide_effect": null,
+  "advance": null,
+  "hash": "a821b7db"
+}

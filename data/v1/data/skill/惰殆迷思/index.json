@@ -22,11 +22,11 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "随机吸取对手4项属性1，并将该属性附加给自己",
-          "analyze_info": "[sprite name=iconHit]随机[color=#52a5f2]吸取[/color]对手4项属性1，并将该属性附加给自己（boss有效）",
+          "info": "随机吸取对手4项属性-1，并将该属性附加给自己",
+          "analyze_info": "[sprite name=iconHit]随机[color=#52a5f2]吸取[/color]对手4项属性-1，并将该属性附加给自己（boss有效）",
           "args": [
             4,
-            1
+            -1
           ],
           "effect": {
             "id": 425,
@@ -47,11 +47,11 @@
           }
         },
         {
-          "info": "若下回合受到攻击，则对手随机4项能力值--1",
-          "analyze_info": "[sprite name=iconHit]若下回合受到攻击，则对手随机4项能力值--1",
+          "info": "若下回合受到攻击，则对手随机4项能力值-1",
+          "analyze_info": "[sprite name=iconHit]若下回合受到攻击，则对手随机4项能力值-1",
           "args": [
             4,
-            -1
+            1
           ],
           "effect": {
             "id": 715,
@@ -64,5 +64,5 @@
       "advance": null
     }
   },
-  "hash": "ddd9065d"
+  "hash": "615c8646"
 }
