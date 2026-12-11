@@ -1,0 +1,74 @@
+{
+  "id": 38676,
+  "name": "斥空奔雷",
+  "power": 85,
+  "max_pp": 20,
+  "accuracy": 100,
+  "crit_rate": 0.0,
+  "priority": 3,
+  "must_hit": false,
+  "atk_num": 1,
+  "info": null,
+  "category": {
+    "id": 1,
+    "url": "https://api.seerapi.com/v1/skill_category/1"
+  },
+  "type": {
+    "id": 5,
+    "url": "https://api.seerapi.com/v1/element_type_combination/5"
+  },
+  "learned_by_pet": [],
+  "skill_effect": [
+    {
+      "info": "无视对手能力提升状态",
+      "analyze_info": "[sprite name=iconInherent]无视对手能力提升状态（boss有效）",
+      "args": [],
+      "effect": {
+        "id": 494,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/494"
+      }
+    },
+    {
+      "info": "取消本次攻击的致命一击，取消成功则自身下1次攻击必定打出致命一击，若致命一击来源中包含狂怒之雷则攻击后附加对手最大体力30%的百分比伤害",
+      "analyze_info": "[sprite name=iconInherent]取消本次攻击的[color=#52a5f2]致命一击[/color]，取消成功则自身下1次攻击必定打出[color=#52a5f2]致命一击[/color]，若[color=#52a5f2]致命一击来源[/color]中包含[color=#f35555]狂怒之雷[/color]则攻击后附加对手最大体力30%的[color=#52a5f2]百分比伤害[/color]",
+      "args": [],
+      "effect": {
+        "id": 2635,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2635"
+      }
+    },
+    {
+      "info": "双倍吸取对手能力提升状态，吸取成功则使对手下1回合先制-3",
+      "analyze_info": "[sprite name=iconHit]双倍[color=#52a5f2]吸取[/color]对手能力提升状态（boss有效），[color=#52a5f2]吸取[/color]成功则使对手下1回合[color=#52a5f2]先制[/color]-3",
+      "args": [
+        1,
+        3
+      ],
+      "effect": {
+        "id": 1207,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1207"
+      }
+    },
+    {
+      "info": "自身体力低于1/2时造成的伤害为2倍，低于1/3时伤害为3倍",
+      "analyze_info": "[sprite name=iconHit]自身体力低于1/2时造成的伤害为2倍，低于1/3时伤害为3倍（boss有效）",
+      "args": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "effect": {
+        "id": 1252,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1252"
+      }
+    }
+  ],
+  "friend_skill_effect": [],
+  "hide_effect": null,
+  "advance": {
+    "id": 28,
+    "url": "https://api.seerapi.com/v1/pet_advance/28"
+  },
+  "hash": "469c14d8"
+}

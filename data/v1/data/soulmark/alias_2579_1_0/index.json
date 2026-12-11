@@ -1,0 +1,50 @@
+{
+  "data": {
+    "2176": {
+      "id": 2176,
+      "desc": "自身登场时，获得1道狂怒之雷并使自身下1次攻击技能必定打出致命一击，然后自身每有3道狂怒之雷，上述致命一击次数+1；对手下场时，自身每有1次上述致命一击次数，为对手附加1层鸣銮之罚|回合开始时，若自身体力高于最大体力的1/2则当回合造成的攻击伤害提升60%，若自身体力低于最大体力的1/2则当回合攻击技能额外附加自身当前已损失体力60%的百分比伤害，之后若当回合自身为先手方或自身当回合攻击技能的致命一击来源数达到3，则上述效果翻倍|（boss无效）",
+      "desc_formatting_adjustment": null,
+      "analyze_desc": "[sprite name=dot4]自身[color=#57c975]登场时[/color]，获得1道[color=#f35555]狂怒之雷[/color]并使自身下1次攻击技能必定打出[color=#52a5f2]致命一击[/color]，然后自身每有3道[color=#f35555]狂怒之雷[/color]，上述[color=#52a5f2]致命一击[/color]次数+1；对手下场时，自身每有1次上述[color=#52a5f2]致命一击[/color]次数，为对手附加1层[color=#f35555]鸣銮之罚[/color]|[sprite name=dot4][color=#57c975]回合开始时[/color]，若自身体力高于最大体力的1/2则[color=#52a5f2]当回合[/color]造成的[color=#52a5f2]攻击伤害[/color]提升60%，若自身体力低于最大体力的1/2则[color=#52a5f2]当回合[/color]攻击技能额外附加自身当前[color=#52a5f2]已损失体力[/color]60%的[color=#52a5f2]百分比伤害[/color]，之后若[color=#52a5f2]当回合[/color]自身为先手方或自身[color=#52a5f2]当回合[/color]攻击技能的[color=#52a5f2]致命一击来源[/color]数[color=#52a5f2]达到[/color]3，则上述效果翻倍",
+      "pve_effective": true,
+      "intensified": false,
+      "is_adv": true,
+      "pet": [
+        {
+          "id": 3994,
+          "url": "https://api.seerapi.com/v1/pet/3994"
+        }
+      ],
+      "effect": {
+        "effect_args": [
+          1,
+          0
+        ],
+        "effect": {
+          "id": 2579,
+          "url": "https://api.seerapi.com/v1/eid_effect/2579"
+        }
+      },
+      "effect_alias": "alias_2579_1_0",
+      "tag": [
+        {
+          "id": 2,
+          "url": "https://api.seerapi.com/v1/soulmark_tag/2"
+        },
+        {
+          "id": 15,
+          "url": "https://api.seerapi.com/v1/soulmark_tag/15"
+        }
+      ],
+      "intensified_to": null,
+      "from": {
+        "id": 1253,
+        "url": "https://api.seerapi.com/v1/soulmark/1253"
+      },
+      "advance": {
+        "id": 28,
+        "url": "https://api.seerapi.com/v1/pet_advance/28"
+      }
+    }
+  },
+  "hash": "e2c39b71"
+}

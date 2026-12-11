@@ -1,0 +1,26 @@
+{
+  "id": 2639,
+  "args_num": 0,
+  "info": "每次在场限1次，攻击结束时，若本次攻击打出了致命一击且致命一击来源中包含狂怒之雷，则每有1个来源触发1次对手鸣銮之罚的效果，对手体力为0时鸣銮之罚中的百分比伤害改为于下次战斗阶段结束后附加",
+  "info_formatting_adjustment": "每次在场限1次，攻击结束时，若<condition>本次攻击打出了致命一击且来源中包含狂怒之雷</condition>，则每有1个来源触发1次对手鸣銮之罚的效果\r\n--><condition>对手体力为0时</condition>鸣銮之罚中的百分比伤害改为于下次战斗阶段结束后附加",
+  "analyze_info": "[sprite name=iconHit]每次在场限1次，[color=#57c975]攻击结束时[/color]，若本次攻击打出了[color=#52a5f2]致命一击[/color]且[color=#52a5f2]致命一击来源[/color]中包含[color=#f35555]狂怒之雷[/color]，则每有1个来源触发1次对手[color=#f35555]鸣銮之罚[/color]的效果，对手体力为0时[color=#f35555]鸣銮之罚[/color]中的[color=#52a5f2]百分比伤害[/color]改为于下次战斗阶段结束后附加",
+  "pve_effective": false,
+  "param": null,
+  "skill": [
+    {
+      "id": 38678,
+      "url": "https://api.seerapi.com/v1/skill/38678"
+    },
+    {
+      "id": 38679,
+      "url": "https://api.seerapi.com/v1/skill/38679"
+    }
+  ],
+  "tag": [
+    {
+      "id": 8553,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/8553"
+    }
+  ],
+  "hash": "6639b492"
+}

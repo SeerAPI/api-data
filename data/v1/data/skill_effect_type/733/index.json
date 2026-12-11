@@ -1,9 +1,9 @@
 {
   "id": 733,
   "args_num": 1,
-  "info": "反转自身能力下降状态，反转成功则对手{0}",
-  "info_formatting_adjustment": "反转自身能力下降状态\r\n--><condition>反转成功</condition>则对手{0}",
-  "analyze_info": "[sprite name=iconHit]反转自身能力下降状态，反转成功则对手[color=#57c975]{0}[/color]",
+  "info": "反转自身能力下降状态，反转成功令对手{0}",
+  "info_formatting_adjustment": "反转自身能力下降状态\r\n--><condition>反转成功</condition>令对手{0}",
+  "analyze_info": "[sprite name=iconHit]反转自身能力下降状态，反转成功令对手[color=#57c975]{0}[/color]",
   "pve_effective": false,
   "param": [
     {
@@ -130,6 +130,10 @@
     {
       "id": 38645,
       "url": "https://api.seerapi.com/v1/skill/38645"
+    },
+    {
+      "id": 38677,
+      "url": "https://api.seerapi.com/v1/skill/38677"
     }
   ],
   "tag": [
@@ -142,5 +146,5 @@
       "url": "https://api.seerapi.com/v1/skill_effect_type_tag/813"
     }
   ],
-  "hash": "a2b8a099"
+  "hash": "39b229b1"
 }
