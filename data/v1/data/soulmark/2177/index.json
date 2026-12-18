@@ -1,0 +1,48 @@
+{
+  "id": 2177,
+  "desc": "自身登场时，令对手下1回合无法主动切换精灵|自身使用攻击技能后，若当回合自身造成的攻击伤害低于200，则令对手瘫痪1回合且下回合自身造成的攻击伤害提升100%，若当回合自身造成的攻击伤害高于200，则下回合自身所有技能先制+1|（boss无效）",
+  "desc_formatting_adjustment": null,
+  "analyze_desc": "[sprite name=dot4]自身[color=#57c975]登场时[/color]，令对手下1回合无法[color=#52a5f2]主动切换[/color]精灵|[sprite name=dot4]自身使用攻击技能后，若[color=#52a5f2]当回合[/color]自身造成的[color=#52a5f2]攻击伤害[/color]低于200，则令对手[color=#57c975]瘫痪[/color]1回合且下回合自身造成的[color=#52a5f2]攻击伤害[/color]提升100%，若[color=#52a5f2]当回合[/color]自身造成的[color=#52a5f2]攻击伤害[/color]高于200，则下回合自身所有[color=#52a5f2]技能先制[/color]+1",
+  "pve_effective": true,
+  "intensified": false,
+  "is_adv": false,
+  "pet": [
+    {
+      "id": 4975,
+      "url": "https://api.seerapi.com/v1/pet/4975"
+    }
+  ],
+  "effect": {
+    "effect_args": [
+      1,
+      0
+    ],
+    "effect": {
+      "id": 2580,
+      "url": "https://api.seerapi.com/v1/eid_effect/2580"
+    }
+  },
+  "effect_alias": "alias_2580_1_0",
+  "tag": [
+    {
+      "id": 19,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/19"
+    },
+    {
+      "id": 11,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/11"
+    },
+    {
+      "id": 2,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/2"
+    },
+    {
+      "id": 10,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/10"
+    }
+  ],
+  "intensified_to": null,
+  "from": null,
+  "advance": null,
+  "hash": "4c0b935f"
+}

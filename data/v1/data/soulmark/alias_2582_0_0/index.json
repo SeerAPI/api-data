@@ -1,0 +1,48 @@
+{
+  "data": {
+    "2179": {
+      "id": 2179,
+      "desc": "首次登场时，自身获得3回合神代禁忌元素|自身使用技能后，自身吸取所造成技能伤害50%的体力，若未造成伤害则改为令对手冰封|本场战斗限1次，战斗阶段结束时，若自身体力低于最大体力的1/3，则恢复自身全部体力值与PP值，并解除自身所处的异常状态|（boss有效）",
+      "desc_formatting_adjustment": null,
+      "analyze_desc": "[sprite name=dot1][color=#52a5f2]首次[/color][color=#57c975]登场时[/color]，自身获得3回合[color=#f35555]神代禁忌元素[/color]|[sprite name=dot1]自身[color=#57c975]使用技能后[/color]，自身[color=#52a5f2]吸取[/color]所造成技能伤害50%的体力，若未造成伤害则改为令对手[color=#57c975]冰封[/color]|[sprite name=dot1]本场战斗限1次，[color=#57c975]战斗阶段结束时[/color]，若自身体力低于最大体力的1/3，则恢复自身全部体力值与PP值，并解除自身所处的异常状态",
+      "pve_effective": false,
+      "intensified": false,
+      "is_adv": false,
+      "pet": [
+        {
+          "id": 4977,
+          "url": "https://api.seerapi.com/v1/pet/4977"
+        }
+      ],
+      "effect": {
+        "effect_args": [
+          0,
+          0
+        ],
+        "effect": {
+          "id": 2582,
+          "url": "https://api.seerapi.com/v1/eid_effect/2582"
+        }
+      },
+      "effect_alias": "alias_2582_0_0",
+      "tag": [
+        {
+          "id": 7,
+          "url": "https://api.seerapi.com/v1/soulmark_tag/7"
+        },
+        {
+          "id": 6,
+          "url": "https://api.seerapi.com/v1/soulmark_tag/6"
+        },
+        {
+          "id": 11,
+          "url": "https://api.seerapi.com/v1/soulmark_tag/11"
+        }
+      ],
+      "intensified_to": null,
+      "from": null,
+      "advance": null
+    }
+  },
+  "hash": "84908ba"
+}

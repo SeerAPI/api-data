@@ -1,0 +1,44 @@
+{
+  "id": 2178,
+  "desc": "首次登场时，自身获得3回合神代禁忌元素|自身的攻击、特攻等于其中最高的一项|战斗阶段结束时，若双方任意一方使用了物理攻击技能，则令对手烧伤且自身恢复最大体力的1/4，若双方任意一方使用了特殊攻击技能，则令对手焚烬且自身获得最大体力的1/4的护盾|（boss有效）",
+  "desc_formatting_adjustment": null,
+  "analyze_desc": "[sprite name=dot1][color=#52a5f2]首次[/color][color=#57c975]登场时[/color]，自身获得3回合[color=#f35555]神代禁忌元素[/color]|[sprite name=dot1]自身的攻击、特攻等于其中最高的一项|[sprite name=dot1][color=#57c975]战斗阶段结束时[/color]，若双方任意一方使用了物理攻击技能，则令对手[color=#57c975]烧伤[/color]且自身恢复最大体力的1/4，若双方任意一方使用了特殊攻击技能，则令对手[color=#57c975]焚烬[/color]且自身获得最大体力的1/4的[color=#57c975]护盾[/color]",
+  "pve_effective": true,
+  "intensified": false,
+  "is_adv": false,
+  "pet": [
+    {
+      "id": 4976,
+      "url": "https://api.seerapi.com/v1/pet/4976"
+    }
+  ],
+  "effect": {
+    "effect_args": [
+      0,
+      0
+    ],
+    "effect": {
+      "id": 2583,
+      "url": "https://api.seerapi.com/v1/eid_effect/2583"
+    }
+  },
+  "effect_alias": "alias_2583_0_0",
+  "tag": [
+    {
+      "id": 7,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/7"
+    },
+    {
+      "id": 2,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/2"
+    },
+    {
+      "id": 11,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/11"
+    }
+  ],
+  "intensified_to": null,
+  "from": null,
+  "advance": null,
+  "hash": "7e78d8be"
+}
