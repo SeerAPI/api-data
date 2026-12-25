@@ -10,7 +10,7 @@
       "priority": 3,
       "must_hit": false,
       "atk_num": 1,
-      "info": " ",
+      "info": null,
       "category": {
         "id": 1,
         "url": "https://api.seerapi.com/v1/skill_category/1"
@@ -22,8 +22,8 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "4回合内对手使用攻击技能后100%令对手感染，未触发则100%令对手中毒；4回合内对手使用属性技能后100%令对手中毒，未触发则100%令对手感染",
-          "analyze_info": "[sprite name=iconHit]4回合内对手使用攻击技能后100%令对手[color=#57c975]感染[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]中毒[/color]；4回合内对手使用属性技能后100%令对手[color=#57c975]中毒[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]感染[/color]",
+          "info": "",
+          "analyze_info": "[sprite name=iconHit]",
           "args": [
             4,
             100,
@@ -41,5 +41,5 @@
       "advance": null
     }
   },
-  "hash": "23c6bbc2"
+  "hash": "e0a7cb9c"
 }

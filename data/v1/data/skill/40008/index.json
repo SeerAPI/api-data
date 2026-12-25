@@ -8,7 +8,7 @@
   "priority": 0,
   "must_hit": true,
   "atk_num": 1,
-  "info": " ",
+  "info": null,
   "category": {
     "id": 2,
     "url": "https://api.seerapi.com/v1/skill_category/2"
@@ -20,8 +20,8 @@
   "learned_by_pet": [],
   "skill_effect": [
     {
-      "info": "先出手时100%令对手烧伤，未触发则100%令对手焚烬；后出手时100%令对手焚烬，未触发则100%令对手烧伤",
-      "analyze_info": "[sprite name=iconHit]先出手时100%令对手[color=#57c975]烧伤[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]焚烬[/color]；后出手时100%令对手[color=#57c975]焚烬[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]烧伤[/color]",
+      "info": "",
+      "analyze_info": "[sprite name=iconHit]",
       "args": [
         100,
         2,
@@ -36,5 +36,5 @@
   "friend_skill_effect": [],
   "hide_effect": null,
   "advance": null,
-  "hash": "766ea747"
+  "hash": "3363f57e"
 }

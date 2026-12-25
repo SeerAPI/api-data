@@ -1,9 +1,9 @@
 {
   "id": 2644,
   "args_num": 5,
-  "info": "{0}回合内每回合吸取对手最大体力的1/{1}，自身体力低于1/{2}时效果翻倍，对手免疫百分比伤害时自身{3}回合内{4}%闪避对手的攻击",
-  "info_formatting_adjustment": "{0}回合内每回合吸取对手最大体力的1/{1}\r\n--><condition>自身体力低于1/{2}时</condition>效果翻倍\r\n--><condition>对手免疫百分比伤害时</condition>自身{3}回合内{4}%闪避对手的攻击",
-  "analyze_info": "[sprite name=iconHit]{0}回合内每回合[color=#52a5f2]吸取[/color]对手最大体力的1/{1}，自身体力低于1/{2}时效果翻倍，对手免疫[color=#52a5f2]百分比伤害[/color]时自身{3}回合内{4}%闪避对手的攻击",
+  "info": "",
+  "info_formatting_adjustment": null,
+  "analyze_info": "[sprite name=iconHit]",
   "pve_effective": false,
   "param": null,
   "skill": [
@@ -12,15 +12,6 @@
       "url": "https://api.seerapi.com/v1/skill/40005"
     }
   ],
-  "tag": [
-    {
-      "id": 35850,
-      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/35850"
-    },
-    {
-      "id": 59570,
-      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/59570"
-    }
-  ],
-  "hash": "7192a189"
+  "tag": [],
+  "hash": "ea6b9032"
 }

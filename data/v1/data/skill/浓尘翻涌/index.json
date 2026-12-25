@@ -47,7 +47,7 @@
       "priority": 0,
       "must_hit": true,
       "atk_num": 1,
-      "info": "恢复自身一定体力",
+      "info": null,
       "category": {
         "id": 4,
         "url": "https://api.seerapi.com/v1/skill_category/4"
@@ -59,8 +59,8 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "恢复对手护盾、护罩之和的体力值，若对手的护盾与护罩相等则消除对手的护盾、护罩并附加等量的固定伤害",
-          "analyze_info": "[sprite name=iconHit]恢复对手[color=#57c975]护盾[/color]、[color=#57c975]护罩[/color]之和的体力值，若对手的[color=#57c975]护盾[/color]与[color=#57c975]护罩[/color]相等则消除对手的[color=#57c975]护盾[/color]、[color=#57c975]护罩[/color]并附加等量的[color=#52a5f2]固定伤害[/color]",
+          "info": "",
+          "analyze_info": "[sprite name=iconHit]",
           "args": [],
           "effect": {
             "id": 2640,
@@ -73,5 +73,5 @@
       "advance": null
     }
   },
-  "hash": "f0c33d3c"
+  "hash": "ca53b8f"
 }

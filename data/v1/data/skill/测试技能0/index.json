@@ -10,7 +10,7 @@
       "priority": 3,
       "must_hit": false,
       "atk_num": 1,
-      "info": " ",
+      "info": null,
       "category": {
         "id": 1,
         "url": "https://api.seerapi.com/v1/skill_category/1"
@@ -22,8 +22,8 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "自身每有1点水元素，附加对手最大体力的15%的百分比伤害且1回合内免疫受到的攻击伤害",
-          "analyze_info": "[sprite name=iconHit]自身每有1点水元素，附加对手最大体力的15%的[color=#52a5f2]百分比伤害[/color]且1回合内免疫受到的[color=#52a5f2]攻击伤害[/color]",
+          "info": "",
+          "analyze_info": "[sprite name=iconHit]",
           "args": [
             15,
             1
@@ -39,5 +39,5 @@
       "advance": null
     }
   },
-  "hash": "93b737fe"
+  "hash": "8de602bc"
 }
