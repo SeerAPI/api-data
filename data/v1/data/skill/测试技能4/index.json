@@ -22,16 +22,15 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "本场战斗己方精灵每在场下受到1点伤害，汲取对手1点体力恢复至己方不在场精灵，最高不超过对手最大体力的50%",
-          "analyze_info": "[sprite name=iconHit]本场战斗[color=#52a5f2]己方[/color]精灵每在场下受到1点伤害，汲取对手1点体力恢复至[color=#52a5f2]己方[/color]不在场精灵，最高不超过对手最大体力的50%",
+          "info": "解除自身所处的异常状态，解除成功则恢复己方不在场精灵100点体力，自身每有1点草元素效果提升50点",
+          "analyze_info": "[sprite name=iconHit]解除自身所处的异常状态，解除成功则恢复[color=#52a5f2]己方[/color]不在场精灵100点体力，自身每有1点草元素效果提升50点",
           "args": [
-            1,
-            1,
+            100,
             50
           ],
           "effect": {
-            "id": 2532,
-            "url": "https://api.seerapi.com/v1/skill_effect_type/2532"
+            "id": 2645,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2645"
           }
         }
       ],
@@ -40,5 +39,5 @@
       "advance": null
     }
   },
-  "hash": "38d1e8e0"
+  "hash": "17183c75"
 }

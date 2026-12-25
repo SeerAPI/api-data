@@ -22,14 +22,12 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "自身携带技能中含有的光系不少于暗影系时必定打出致命一击，暗影系不少于光系时吸取对手最大体力的1/4",
-          "analyze_info": "[sprite name=iconComp]自身携带技能中含有的光系不少于暗影系时必定打出[color=#52a5f2]致命一击[/color]，暗影系不少于光系时[color=#52a5f2]吸取[/color]对手最大体力的1/4",
-          "args": [
-            4
-          ],
+          "info": "无视对手攻击免疫效果，本次攻击无效后恢复自身全部体力",
+          "analyze_info": "[sprite name=iconInherent]无视对手[color=#52a5f2]攻击免疫效果[/color]，本次攻击无效后恢复自身全部体力",
+          "args": [],
           "effect": {
-            "id": 2202,
-            "url": "https://api.seerapi.com/v1/skill_effect_type/2202"
+            "id": 2649,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2649"
           }
         }
       ],
@@ -38,5 +36,5 @@
       "advance": null
     }
   },
-  "hash": "6bec92ed"
+  "hash": "b8453c15"
 }

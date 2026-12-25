@@ -22,15 +22,15 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "3回合内若对手处于中毒则对手无法行动",
-          "analyze_info": "[sprite name=iconHit]3回合内若对手处于[color=#57c975]中毒[/color]则对手无法行动",
+          "info": "自身每有1点草元素，自身恢复最大体力的1/3且1回合内选择使用技能不受PP值限制",
+          "analyze_info": "[sprite name=iconHit]自身每有1点草元素，自身恢复最大体力的1/3且1回合内选择使用技能[color=#52a5f2]不受PP值限制[/color]",
           "args": [
             3,
             1
           ],
           "effect": {
-            "id": 2529,
-            "url": "https://api.seerapi.com/v1/skill_effect_type/2529"
+            "id": 2643,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2643"
           }
         }
       ],
@@ -39,5 +39,5 @@
       "advance": null
     }
   },
-  "hash": "a932b131"
+  "hash": "e820bec7"
 }

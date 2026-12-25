@@ -20,20 +20,23 @@
   "learned_by_pet": [],
   "skill_effect": [
     {
-      "info": "100%令对手麻痹，未触发则解除自身所处的异常状态",
-      "analyze_info": "[sprite name=iconHit]100%令对手[color=#57c975]麻痹[/color]，未触发则解除自身所处的异常状态",
+      "info": "4回合内每回合吸取对手最大体力的1/3，自身体力低于1/2时效果翻倍，对手免疫百分比伤害时自身2回合内100%闪避对手的攻击",
+      "analyze_info": "[sprite name=iconHit]4回合内每回合[color=#52a5f2]吸取[/color]对手最大体力的1/3，自身体力低于1/2时效果翻倍，对手免疫[color=#52a5f2]百分比伤害[/color]时自身2回合内100%闪避对手的攻击",
       "args": [
-        100,
-        0
+        4,
+        3,
+        2,
+        2,
+        100
       ],
       "effect": {
-        "id": 2530,
-        "url": "https://api.seerapi.com/v1/skill_effect_type/2530"
+        "id": 2644,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2644"
       }
     }
   ],
   "friend_skill_effect": [],
   "hide_effect": null,
   "advance": null,
-  "hash": "665b5ca0"
+  "hash": "a697e712"
 }

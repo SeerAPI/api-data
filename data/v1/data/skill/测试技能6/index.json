@@ -22,16 +22,16 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "100%令对手狂信，未触发则消除对手回合类效果并令自身狂信",
-          "analyze_info": "[sprite name=iconHit]100%令对手[color=#57c975]狂信[/color]，未触发则消除对手[color=#52a5f2]回合类效果[/color]并令自身[color=#57c975]狂信[/color]",
+          "info": "先出手时100%令对手烧伤，未触发则100%令对手焚烬；后出手时100%令对手焚烬，未触发则100%令对手烧伤",
+          "analyze_info": "[sprite name=iconHit]先出手时100%令对手[color=#57c975]烧伤[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]焚烬[/color]；后出手时100%令对手[color=#57c975]焚烬[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]烧伤[/color]",
           "args": [
             100,
-            41,
-            41
+            2,
+            22
           ],
           "effect": {
-            "id": 2471,
-            "url": "https://api.seerapi.com/v1/skill_effect_type/2471"
+            "id": 2647,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2647"
           }
         }
       ],
@@ -40,5 +40,5 @@
       "advance": null
     }
   },
-  "hash": "e365e75d"
+  "hash": "92eab021"
 }

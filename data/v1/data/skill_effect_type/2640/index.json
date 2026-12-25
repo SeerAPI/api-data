@@ -1,0 +1,30 @@
+{
+  "id": 2640,
+  "args_num": 0,
+  "info": "恢复对手护盾、护罩之和的体力值，若对手的护盾与护罩相等则消除对手的护盾、护罩并附加等量的固定伤害",
+  "info_formatting_adjustment": "恢复对手护盾、护罩之和的体力值\r\n--><condition>若对手的护盾与护罩相等</condition>则消除对手的护盾、护罩并附加等量的固定伤害",
+  "analyze_info": "[sprite name=iconHit]恢复对手[color=#57c975]护盾[/color]、[color=#57c975]护罩[/color]之和的体力值，若对手的[color=#57c975]护盾[/color]与[color=#57c975]护罩[/color]相等则消除对手的[color=#57c975]护盾[/color]、[color=#57c975]护罩[/color]并附加等量的[color=#52a5f2]固定伤害[/color]",
+  "pve_effective": false,
+  "param": null,
+  "skill": [
+    {
+      "id": 40001,
+      "url": "https://api.seerapi.com/v1/skill/40001"
+    }
+  ],
+  "tag": [
+    {
+      "id": 62114,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/62114"
+    },
+    {
+      "id": 30780,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/30780"
+    },
+    {
+      "id": 5734,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/5734"
+    }
+  ],
+  "hash": "4007b735"
+}

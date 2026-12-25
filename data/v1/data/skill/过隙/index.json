@@ -1,0 +1,82 @@
+{
+  "data": {
+    "38689": {
+      "id": 38689,
+      "name": "过隙",
+      "power": 85,
+      "max_pp": 20,
+      "accuracy": 97,
+      "crit_rate": 6.25,
+      "priority": 3,
+      "must_hit": false,
+      "atk_num": 1,
+      "info": null,
+      "category": {
+        "id": 2,
+        "url": "https://api.seerapi.com/v1/skill_category/2"
+      },
+      "type": {
+        "id": 71,
+        "url": "https://api.seerapi.com/v1/element_type_combination/71"
+      },
+      "learned_by_pet": [],
+      "skill_effect": [
+        {
+          "info": "吸取对手能力提升状态，吸取成功则对手空定",
+          "analyze_info": "[sprite name=iconHit][color=#52a5f2]吸取[/color]对手能力提升状态（boss有效），[color=#52a5f2]吸取[/color]成功则对手[color=#57c975]空定[/color]",
+          "args": [
+            40
+          ],
+          "effect": {
+            "id": 948,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/948"
+          }
+        },
+        {
+          "info": "2回合内将对手的攻击、特攻能力降为0点",
+          "analyze_info": "[sprite name=iconHit]2回合内将对手的攻击、特攻能力降为0点",
+          "args": [
+            2,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "effect": {
+            "id": 712,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/712"
+          }
+        },
+        {
+          "info": "未击败对手则100%令对手束缚",
+          "analyze_info": "[sprite name=iconHit]未[color=#57c975]击败[/color]对手则100%令对手[color=#57c975]束缚[/color]",
+          "args": [
+            100,
+            28
+          ],
+          "effect": {
+            "id": 719,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/719"
+          }
+        },
+        {
+          "info": "击败对手则令对手下1次使用的攻击技能无效",
+          "analyze_info": "[sprite name=iconHit][color=#57c975]击败[/color]对手则令对手下1次使用的攻击技能无效",
+          "args": [
+            1
+          ],
+          "effect": {
+            "id": 1128,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/1128"
+          }
+        }
+      ],
+      "friend_skill_effect": [],
+      "hide_effect": null,
+      "advance": null
+    }
+  },
+  "hash": "52792b0c"
+}

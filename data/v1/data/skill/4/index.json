@@ -3,7 +3,7 @@
     "40012": {
       "id": 40012,
       "name": "4",
-      "power": 0,
+      "power": 120,
       "max_pp": 5,
       "accuracy": 100,
       "crit_rate": 6.25,
@@ -22,12 +22,15 @@
       "learned_by_pet": [],
       "skill_effect": [
         {
-          "info": "构造IV：先出手时造成的攻击伤害提升50%",
-          "analyze_info": "[sprite name=iconHit]构造IV：先出手时造成的[color=#52a5f2]攻击伤害[/color]提升50%",
-          "args": [],
+          "info": "自身拥有元素时，消除对手回合类效果、能力提升状态、异常状态，且首次使用后，自身每有1种神代元素，1回合内战斗阶段结束时自身吸取对手等同于此伤害的体力值，最高不超过自身最大体力的30%",
+          "analyze_info": "[sprite name=iconHit]自身拥有元素时，消除对手[color=#52a5f2]回合类效果[/color]、能力提升状态、异常状态，且[color=#52a5f2]首次[/color]使用后，自身每有1种神代元素，1回合内[color=#57c975]战斗阶段结束时[/color]自身[color=#52a5f2]吸取[/color]对手等同于此伤害的体力值，最高不超过自身最大体力的30%",
+          "args": [
+            1,
+            30
+          ],
           "effect": {
-            "id": 2152,
-            "url": "https://api.seerapi.com/v1/skill_effect_type/2152"
+            "id": 2651,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/2651"
           }
         }
       ],
@@ -36,5 +39,5 @@
       "advance": null
     }
   },
-  "hash": "5b4eb7ba"
+  "hash": "c6cdc9fc"
 }

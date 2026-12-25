@@ -20,20 +20,22 @@
   "learned_by_pet": [],
   "skill_effect": [
     {
-      "info": "击败对手时，自身下回合开始时恢复最大体力的1/1并使自身下次攻击后附加恢复量100%的百分比伤害",
-      "analyze_info": "[sprite name=iconHit][color=#57c975]击败[/color]对手时，自身下[color=#52a5f2]回合开始[/color]时恢复最大体力的1/1并使自身下次攻击后附加恢复量100%的[color=#52a5f2]百分比伤害[/color]",
+      "info": "4回合内对手使用攻击技能后100%令对手感染，未触发则100%令对手中毒；4回合内对手使用属性技能后100%令对手中毒，未触发则100%令对手感染",
+      "analyze_info": "[sprite name=iconHit]4回合内对手使用攻击技能后100%令对手[color=#57c975]感染[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]中毒[/color]；4回合内对手使用属性技能后100%令对手[color=#57c975]中毒[/color]，[color=#52a5f2]未触发[/color]则100%令对手[color=#57c975]感染[/color]",
       "args": [
-        1,
-        100
+        4,
+        100,
+        27,
+        1
       ],
       "effect": {
-        "id": 2528,
-        "url": "https://api.seerapi.com/v1/skill_effect_type/2528"
+        "id": 2642,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2642"
       }
     }
   ],
   "friend_skill_effect": [],
   "hide_effect": null,
   "advance": null,
-  "hash": "31df3d0"
+  "hash": "828c0a60"
 }

@@ -20,19 +20,20 @@
   "learned_by_pet": [],
   "skill_effect": [
     {
-      "info": "自身携带技能中含有的光系多于暗影系时60%令对手疲惫，暗影系多于光系时60%令对手害怕",
-      "analyze_info": "[sprite name=iconHit]自身携带技能中含有的光系多于暗影系时60%令对手[color=#57c975]疲惫[/color]，暗影系多于光系时60%令对手[color=#57c975]害怕[/color]",
+      "info": "自身每有1点火元素，造成的攻击伤害提升50%且1回合内受到的固定伤害、百分比伤害减少三分之一",
+      "analyze_info": "[sprite name=iconHit]自身每有1点火元素，造成的[color=#52a5f2]攻击伤害[/color]提升50%且1回合内受到的[color=#52a5f2]固定伤害[/color]、[color=#52a5f2]百分比伤害[/color]减少三分之一",
       "args": [
-        60
+        50,
+        1
       ],
       "effect": {
-        "id": 2201,
-        "url": "https://api.seerapi.com/v1/skill_effect_type/2201"
+        "id": 2648,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2648"
       }
     }
   ],
   "friend_skill_effect": [],
   "hide_effect": null,
   "advance": null,
-  "hash": "612e7d9f"
+  "hash": "e775e2d2"
 }

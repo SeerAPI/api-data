@@ -1,0 +1,56 @@
+{
+  "id": 2181,
+  "desc": "自身受到攻击伤害后，恢复伤害值30%的体力，然后若自身的体力值高于对手，则解除自身所处的异常状态，若自身的体力值低于对手，则本次在场此效果恢复量增加30%|自身造成攻击伤害后，附加伤害值50%的百分比伤害，然后若对手的体力值低于自身，则消除对手的回合类效果，若对手的体力值高于自身，则本次在场此效果的伤害量增加50%|自身被击败时，己方所有不在场精灵恢复本次在场自身所受到的最高的攻击伤害的体力，最高500点|（boss无效）",
+  "desc_formatting_adjustment": null,
+  "analyze_desc": "[sprite name=dot4]自身受到[color=#52a5f2]攻击伤害[/color]后，恢复伤害值30%的体力，[color=#52a5f2]然后[/color]若自身的体力值高于对手，则解除自身所处的异常状态，若自身的体力值低于对手，则本次在场此效果恢复量增加30%|[sprite name=dot4]自身造成[color=#52a5f2]攻击伤害[/color]后，附加伤害值50%的[color=#52a5f2]百分比伤害[/color]，[color=#52a5f2]然后[/color]若对手的体力值低于自身，则消除对手的[color=#52a5f2]回合类效果[/color]，若对手的体力值高于自身，则本次在场此效果的伤害量增加50%|[sprite name=dot4]自身[color=#57c975]被击败[/color]时，[color=#52a5f2]己方[/color]所有不在场精灵恢复本次在场自身所受到的最高的[color=#52a5f2]攻击伤害[/color]的体力，最高500点",
+  "pve_effective": true,
+  "intensified": false,
+  "is_adv": false,
+  "pet": [
+    {
+      "id": 4979,
+      "url": "https://api.seerapi.com/v1/pet/4979"
+    }
+  ],
+  "effect": {
+    "effect_args": [
+      1,
+      0
+    ],
+    "effect": {
+      "id": 2586,
+      "url": "https://api.seerapi.com/v1/eid_effect/2586"
+    }
+  },
+  "effect_alias": "alias_2586_1_0",
+  "tag": [
+    {
+      "id": 6,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/6"
+    },
+    {
+      "id": 8,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/8"
+    },
+    {
+      "id": 15,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/15"
+    },
+    {
+      "id": 9,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/9"
+    },
+    {
+      "id": 2,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/2"
+    },
+    {
+      "id": 5,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/5"
+    }
+  ],
+  "intensified_to": null,
+  "from": null,
+  "advance": null,
+  "hash": "4c25b23"
+}
