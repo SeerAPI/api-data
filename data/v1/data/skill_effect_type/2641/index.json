@@ -1,17 +1,26 @@
 {
   "id": 2641,
   "args_num": 2,
-  "info": "",
+  "info": "自身每有1点神代元素·水，附加对手最大体力{0}%的百分比伤害且{1}回合内受到的攻击伤害减少一半",
   "info_formatting_adjustment": null,
-  "analyze_info": "[sprite name=iconHit]",
+  "analyze_info": "[sprite name=iconHit]自身每有1点[color=#f35555]神代元素·水[/color]，附加对手最大体力{0}%的[color=#52a5f2]百分比伤害[/color]且{1}回合内受到的[color=#52a5f2]攻击伤害[/color]减少一半",
   "pve_effective": false,
   "param": null,
   "skill": [
     {
-      "id": 40002,
-      "url": "https://api.seerapi.com/v1/skill/40002"
+      "id": 38695,
+      "url": "https://api.seerapi.com/v1/skill/38695"
     }
   ],
-  "tag": [],
-  "hash": "18773f47"
+  "tag": [
+    {
+      "id": 60828,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/60828"
+    },
+    {
+      "id": 46009,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/46009"
+    }
+  ],
+  "hash": "30abf04c"
 }

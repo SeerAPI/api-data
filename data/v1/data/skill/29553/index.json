@@ -1,0 +1,86 @@
+{
+  "id": 29553,
+  "name": "神式天启",
+  "power": 0,
+  "max_pp": 5,
+  "accuracy": 95,
+  "crit_rate": null,
+  "priority": 0,
+  "must_hit": true,
+  "atk_num": 1,
+  "info": "全属性都提升了；开始吸取对手的体力了，对手免疫百分比伤害时开始闪避对手的攻击；解除自身所处的异常状态，解除成功则恢复己方不在场精灵的体力；为己方开启尚未拥有的仪式；出手变得更快了",
+  "category": {
+    "id": 4,
+    "url": "https://api.seerapi.com/v1/skill_category/4"
+  },
+  "type": {
+    "id": 8,
+    "url": "https://api.seerapi.com/v1/element_type_combination/8"
+  },
+  "learned_by_pet": [],
+  "skill_effect": [
+    {
+      "info": "全属性+1，后出手时自身强化效果翻倍",
+      "analyze_info": "[sprite name=iconHit][color=#52a5f2]全属性[/color]+1，后出手时自身强化效果翻倍（boss有效）",
+      "args": [
+        1
+      ],
+      "effect": {
+        "id": 1344,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/1344"
+      }
+    },
+    {
+      "info": "4回合内每回合吸取对手最大体力的1/3，自身体力低于1/2时效果翻倍，对手免疫百分比伤害时自身2回合内100%闪避对手的攻击",
+      "analyze_info": "[sprite name=iconHit]4回合内每回合[color=#52a5f2]吸取[/color]对手最大体力的1/3，自身体力低于1/2时效果翻倍，对手免疫[color=#52a5f2]百分比伤害[/color]时自身2回合内100%闪避对手的攻击",
+      "args": [
+        4,
+        3,
+        2,
+        2,
+        100
+      ],
+      "effect": {
+        "id": 2644,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2644"
+      }
+    },
+    {
+      "info": "解除自身所处的异常状态，解除成功则恢复己方不在场精灵100点体力，自身每有1点神代元素·草效果提升50点",
+      "analyze_info": "[sprite name=iconHit]解除自身所处的异常状态，解除成功则恢复[color=#52a5f2]己方[/color]不在场精灵100点体力，自身每有1点[color=#f35555]神代元素·草[/color]效果提升50点",
+      "args": [
+        100,
+        50
+      ],
+      "effect": {
+        "id": 2645,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2645"
+      }
+    },
+    {
+      "info": "为己方开启仪式·和谐、仪式·偏光、仪式·源质中己方没有的仪式",
+      "analyze_info": "[sprite name=iconHit]为[color=#52a5f2]己方[/color]开启[color=#f35555]仪式·和谐[/color]、[color=#f35555]仪式·偏光[/color]、[color=#f35555]仪式·源质[/color]中[color=#52a5f2]己方[/color]没有的[color=#f35555]仪式[/color]",
+      "args": [],
+      "effect": {
+        "id": 2646,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/2646"
+      }
+    },
+    {
+      "info": "下2回合令自身所有技能先制+2",
+      "analyze_info": "[sprite name=iconHit]下2回合令自身所有[color=#52a5f2]技能先制[/color]+2（boss有效）",
+      "args": [
+        2,
+        2
+      ],
+      "effect": {
+        "id": 843,
+        "url": "https://api.seerapi.com/v1/skill_effect_type/843"
+      }
+    }
+  ],
+  "friend_skill_effect": [],
+  "hide_effect": null,
+  "advance": null,
+  "hash": "847fa053"
+}

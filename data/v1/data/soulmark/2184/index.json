@@ -1,0 +1,40 @@
+{
+  "id": 2184,
+  "desc": "自身使用攻击技能时，若对手处于能力提升则令对手混乱，若对手不处于能力提升则造成的攻击伤害提升50%|（boss无效）",
+  "desc_formatting_adjustment": null,
+  "analyze_desc": "[sprite name=dot4]自身使用攻击技能时，若对手处于能力提升则令对手[color=#57c975]混乱[/color]，若对手不处于能力提升则造成的[color=#52a5f2]攻击伤害[/color]提升50%",
+  "pve_effective": true,
+  "intensified": false,
+  "is_adv": false,
+  "pet": [
+    {
+      "id": 4983,
+      "url": "https://api.seerapi.com/v1/pet/4983"
+    }
+  ],
+  "effect": {
+    "effect_args": [
+      1,
+      0
+    ],
+    "effect": {
+      "id": 2587,
+      "url": "https://api.seerapi.com/v1/eid_effect/2587"
+    }
+  },
+  "effect_alias": "alias_2587_1_0",
+  "tag": [
+    {
+      "id": 11,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/11"
+    },
+    {
+      "id": 2,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/2"
+    }
+  ],
+  "intensified_to": null,
+  "from": null,
+  "advance": null,
+  "hash": "7b86b9ff"
+}

@@ -1,0 +1,44 @@
+{
+  "id": 2183,
+  "desc": "自身登场时，为己方开启仪式·和谐、仪式·偏光、仪式·源质三种仪式中未完成的仪式各4回合；自身受到致死伤害后，若己方拥有神迹，则随机消耗一个神迹，自身主动恢复1点体力并令对手睡眠|自身使用技能命中时，若本次技能为物理攻击技能/特殊攻击技能/属性技能，则自身获得1点神代元素·水/火/草，最多拥有3点，获得时若已经达到3点，则替换最先获得的神代元素|自身存活于出战阵容时，己方在场的其他精灵首次受到致死伤害后，自身令其主动恢复1点体力，恢复成功下回合自身驱逐己方在场精灵以出战，之后本场战斗自身登场时消除对手的能力提升状态、回合类效果，消除成功任意一项则完成己方的所有仪式、自身本场战斗此效果失效且3回合内自身免疫受到的异常状态|自身先出手时，1回合内对手属性技能无效，己方拥有神迹时回合数翻倍；自身后出手时，当回合造成的攻击伤害提升75%，己方拥有神迹时百分比翻倍|战斗阶段结束时，若当回合自身未使用技能，则获得当回合所选择技能提及的神代元素，获得成功则自身恢复最大体力的1/3，自身的神代元素达到3点时额外解除自身所处的异常状态|（boss无效）",
+  "desc_formatting_adjustment": null,
+  "analyze_desc": "[sprite name=dot4]自身[color=#57c975]登场时[/color]，为[color=#52a5f2]己方[/color]开启[color=#f35555]仪式[/color][color=#f35555]·和谐(614)[/color]、[color=#f35555]仪式·偏光(615)[/color]、[color=#f35555]仪式·源质(616)[/color]中未完成的[color=#f35555]仪式[/color]各4回合；自身受到[color=#52a5f2]致死伤害[/color]后，若[color=#52a5f2]己方[/color]拥有[color=#f35555]神迹[/color][size=0][color=#f35555]神迹·和谐(617)[/color][color=#f35555]神迹·偏光(618)[/color][color=#f35555]神迹·源质(619)[/color][/size]，则随机消耗一个[color=#f35555]神迹[/color]，自身主动恢复1点体力并令对手[color=#57c975]睡眠[/color]|[sprite name=dot4]自身使用技能命中时，若本次技能为物理攻击技能/特殊攻击技能/属性技能，则自身获得1点[color=#f35555]神代元素[/color][color=#f35555]·水(610)[/color]/[color=#f35555]火(611)[/color]/[color=#f35555]草(612)[/color]，最多拥有3点，获得时若已经[color=#52a5f2]达到[/color]3点，则替换最先获得的[color=#f35555]神代元素[/color]|[sprite name=dot4]自身存活于[color=#52a5f2]出战[/color]阵容时，[color=#52a5f2]己方[/color]在场的其他精灵[color=#52a5f2]首次[/color]受到[color=#52a5f2]致死伤害[/color]后，自身令其主动恢复1点体力，恢复成功下回合自身[color=#52a5f2]驱逐[/color][color=#52a5f2]己方[/color]在场精灵以[color=#52a5f2]出战[/color]，之后本场战斗自身[color=#57c975]登场时[/color]消除对手的能力提升状态、[color=#52a5f2]回合类效果[/color]，消除成功任意一项则完成[color=#52a5f2]己方[/color]的所有[color=#f35555]仪式[/color]、自身本场战斗此效果失效且3回合内自身免疫受到的异常状态|[sprite name=dot4]自身先出手时，1回合内对手属性[color=#52a5f2]技能无效[/color]，[color=#52a5f2]己方[/color]拥有[color=#f35555]神迹[/color]时回合数翻倍；自身后出手时，[color=#52a5f2]当回合[/color]造成的[color=#52a5f2]攻击伤害[/color]提升75%，[color=#52a5f2]己方[/color]拥有[color=#f35555]神迹[/color]时百分比翻倍|[sprite name=dot4][color=#57c975]战斗阶段结束时[/color]，若[color=#52a5f2]当回合[/color]自身未使用技能，则获得[color=#52a5f2]当回合[/color]所选择技能提及的[color=#f35555]神代元素[/color]，获得成功则自身恢复最大体力的1/3，自身的[color=#f35555]神代元素[/color][color=#52a5f2]达到[/color]3点时额外解除自身所处的异常状态",
+  "pve_effective": false,
+  "intensified": false,
+  "is_adv": false,
+  "pet": [
+    {
+      "id": 4982,
+      "url": "https://api.seerapi.com/v1/pet/4982"
+    }
+  ],
+  "effect": {
+    "effect_args": [
+      1,
+      0
+    ],
+    "effect": {
+      "id": 2584,
+      "url": "https://api.seerapi.com/v1/eid_effect/2584"
+    }
+  },
+  "effect_alias": "alias_2584_1_0",
+  "tag": [
+    {
+      "id": 5,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/5"
+    },
+    {
+      "id": 6,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/6"
+    },
+    {
+      "id": 8,
+      "url": "https://api.seerapi.com/v1/soulmark_tag/8"
+    }
+  ],
+  "intensified_to": null,
+  "from": null,
+  "advance": null,
+  "hash": "1253d19b"
+}

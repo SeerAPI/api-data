@@ -1,17 +1,26 @@
 {
   "id": 2645,
   "args_num": 2,
-  "info": "",
-  "info_formatting_adjustment": null,
-  "analyze_info": "[sprite name=iconHit]",
+  "info": "解除自身所处的异常状态，解除成功则恢复己方不在场精灵{0}点体力，自身每有1点神代元素·草效果提升{1}点",
+  "info_formatting_adjustment": "解除自身所处的异常状态\r\n--><condition>解除成功</condition>则恢复己方不在场精灵{0}点体力，自身每有1点神代元素·草效果提升{1}点",
+  "analyze_info": "[sprite name=iconHit]解除自身所处的异常状态，解除成功则恢复[color=#52a5f2]己方[/color]不在场精灵{0}点体力，自身每有1点[color=#f35555]神代元素·草[/color]效果提升{1}点",
   "pve_effective": false,
   "param": null,
   "skill": [
     {
-      "id": 40006,
-      "url": "https://api.seerapi.com/v1/skill/40006"
+      "id": 29553,
+      "url": "https://api.seerapi.com/v1/skill/29553"
     }
   ],
-  "tag": [],
-  "hash": "8bf9688f"
+  "tag": [
+    {
+      "id": 37134,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/37134"
+    },
+    {
+      "id": 62114,
+      "url": "https://api.seerapi.com/v1/skill_effect_type_tag/62114"
+    }
+  ],
+  "hash": "c6dab64c"
 }

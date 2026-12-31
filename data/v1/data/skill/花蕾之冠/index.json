@@ -1,0 +1,53 @@
+{
+  "data": {
+    "29561": {
+      "id": 29561,
+      "name": "花蕾之冠",
+      "power": 0,
+      "max_pp": 10,
+      "accuracy": 95,
+      "crit_rate": null,
+      "priority": 0,
+      "must_hit": true,
+      "atk_num": 1,
+      "info": "消除对手回合类效果，消除成功则令对手中毒了；附加一定量当前体力值的伤害",
+      "category": {
+        "id": 4,
+        "url": "https://api.seerapi.com/v1/skill_category/4"
+      },
+      "type": {
+        "id": 8,
+        "url": "https://api.seerapi.com/v1/element_type_combination/8"
+      },
+      "learned_by_pet": [],
+      "skill_effect": [
+        {
+          "info": "消除对手回合类效果，消除成功则令对手中毒",
+          "analyze_info": "[sprite name=iconHit]消除对手[color=#52a5f2]回合类效果[/color]，消除成功则令对手[color=#57c975]中毒[/color]",
+          "args": [
+            1
+          ],
+          "effect": {
+            "id": 889,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/889"
+          }
+        },
+        {
+          "info": "附加30%当前体力值的伤害",
+          "analyze_info": "[sprite name=iconHit]附加30%当前体力值的伤害（boss有效）",
+          "args": [
+            30
+          ],
+          "effect": {
+            "id": 192,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/192"
+          }
+        }
+      ],
+      "friend_skill_effect": [],
+      "hide_effect": null,
+      "advance": null
+    }
+  },
+  "hash": "89913bde"
+}

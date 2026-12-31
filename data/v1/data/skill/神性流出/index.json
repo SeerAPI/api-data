@@ -1,0 +1,53 @@
+{
+  "data": {
+    "38710": {
+      "id": 38710,
+      "name": "神性流出",
+      "power": 130,
+      "max_pp": 10,
+      "accuracy": 100,
+      "crit_rate": 6.25,
+      "priority": 0,
+      "must_hit": false,
+      "atk_num": 1,
+      "info": null,
+      "category": {
+        "id": 2,
+        "url": "https://api.seerapi.com/v1/skill_category/2"
+      },
+      "type": {
+        "id": 134,
+        "url": "https://api.seerapi.com/v1/element_type_combination/134"
+      },
+      "learned_by_pet": [],
+      "skill_effect": [
+        {
+          "info": "若体力低于对手，技能威力翻倍",
+          "analyze_info": "[sprite name=iconHit]若体力低于对手，技能[color=#52a5f2]威力[/color]翻倍（boss有效）",
+          "args": [
+            1
+          ],
+          "effect": {
+            "id": 606,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/606"
+          }
+        },
+        {
+          "info": "未击败对手则己方下1次攻击技能必定打出致命一击",
+          "analyze_info": "[sprite name=iconHit]未[color=#57c975]击败[/color]对手则[color=#52a5f2]己方[/color]下1次攻击技能必定打出[color=#52a5f2]致命一击[/color]（boss有效）",
+          "args": [
+            1
+          ],
+          "effect": {
+            "id": 933,
+            "url": "https://api.seerapi.com/v1/skill_effect_type/933"
+          }
+        }
+      ],
+      "friend_skill_effect": [],
+      "hide_effect": null,
+      "advance": null
+    }
+  },
+  "hash": "13003357"
+}
